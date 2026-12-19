@@ -12,6 +12,7 @@ import type {
 import type React from 'react';
 
 interface UseDrawingOptions {
+  // eslint-disable-next-line unicorn/no-null -- React ref types require null
   boardRef: React.RefObject<HTMLDivElement | null>;
   drawable: boolean;
   onAnnotationChange?: (annotations: Annotations) => void;

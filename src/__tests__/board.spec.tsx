@@ -184,6 +184,7 @@ describe('Board', () => {
     const kingSquare = container.querySelector('[data-square="e1"]');
     const pieceDiv = kingSquare?.querySelector(
       '[data-piece]',
+      // eslint-disable-next-line unicorn/no-null -- querySelector returns null
     ) as HTMLElement | null;
     expect(pieceDiv?.style.backgroundImage).toBe(`url("${customWK}")`);
   });

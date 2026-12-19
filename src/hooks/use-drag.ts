@@ -12,6 +12,7 @@ interface DragState {
 }
 
 interface UseDragOptions {
+  // eslint-disable-next-line unicorn/no-null -- React ref types require null
   boardRef: React.RefObject<HTMLDivElement | null>;
   clearAnnotations?: () => void;
   interactive: boolean;

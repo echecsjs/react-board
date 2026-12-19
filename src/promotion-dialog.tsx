@@ -4,6 +4,8 @@ import type { PieceKey, PieceSet, PromotionPiece } from './types.js';
 import type { Color } from '@echecs/position';
 import type React from 'react';
 
+const MULTIPLICATION_SIGN = '\u{D7}';
+
 interface PromotionDialogProperties {
   color: 'black' | 'white';
   onCancel?: () => void;
@@ -95,7 +97,7 @@ function PromotionDialog({
             fontSize: squareSize * 0.3,
           }}
         >
-          {'\u{D7}'}
+          {MULTIPLICATION_SIGN}
         </div>
       )}
     </div>

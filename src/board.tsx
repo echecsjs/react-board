@@ -337,9 +337,9 @@ function Board({
                 ...(animOffset && {
                   transform: `translate(${animOffset.x}px, ${animOffset.y}px)`,
                   transition:
-                    animOffset.x !== 0 || animOffset.y !== 0
-                      ? 'none'
-                      : 'var(--board-piece-transition, transform 200ms ease)',
+                    animOffset.x === 0 && animOffset.y === 0
+                      ? 'var(--board-piece-transition, transform 200ms ease)'
+                      : 'none',
                 }),
               }
             : undefined;

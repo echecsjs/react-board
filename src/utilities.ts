@@ -22,9 +22,9 @@ interface PieceDelta {
 }
 
 /**
- * Returns 1-based `{ col, row }` for CSS grid placement of a square,
- * taking orientation into account.
- */
+Returns 1-based `{ col, row }` for CSS grid placement of a square,
+taking orientation into account.
+*/
 function squareCoords(
   square: Square,
   orientation: 'black' | 'white',
@@ -41,9 +41,9 @@ function squareCoords(
 }
 
 /**
- * Returns `'dark'` or `'light'` for the given square.
- * a1 is dark (odd sum of file+rank indices).
- */
+Returns `'dark'` or `'light'` for the given square.
+a1 is dark (odd sum of file+rank indices).
+*/
 function squareColor(square: Square): 'dark' | 'light' {
   const file = square.at(0) as (typeof FILES)[number];
   const rank = square.at(1) as (typeof RANKS)[number];
@@ -56,13 +56,13 @@ function squareColor(square: Square): 'dark' | 'light' {
 }
 
 /**
- * Returns an array of `{ from, to, piece }` for each piece that moved
- * between `oldPos` and `newPos`. A piece that disappeared is not included
- * unless it reappears on another square.
- *
- * Uses a greedy match: for each piece type present in both positions,
- * pairs up squares that changed.
- */
+Returns an array of `{ from, to, piece }` for each piece that moved
+between `oldPos` and `newPos`. A piece that disappeared is not included
+unless it reappears on another square.
+
+Uses a greedy match: for each piece type present in both positions,
+pairs up squares that changed.
+*/
 function diffPositions(
   oldPos: Map<Square, Piece>,
   newPos: Map<Square, Piece>,
@@ -156,7 +156,7 @@ function coordsToSquare(
   const file = FILES[fileIndex];
   const rank = RANKS[rankIndex];
 
-  return !file || !rank ? undefined : (`${file}${rank}` as Square);
+  return file && rank ? (`${file}${rank}` as Square) : undefined;
 }
 
 function getSquareFromPointer(
