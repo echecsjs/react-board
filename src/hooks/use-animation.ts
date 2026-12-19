@@ -21,6 +21,7 @@ function useAnimation(
   squareSize: number,
   orientation: 'black' | 'white',
   isAnimated: boolean,
+  // eslint-disable-next-line unicorn/no-null -- React ref types require null
   boardReference: React.RefObject<HTMLDivElement | null>,
   dropReference: React.MutableRefObject<DropInfo | undefined>,
 ): Map<Square, AnimationOffset> {

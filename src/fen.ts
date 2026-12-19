@@ -18,11 +18,11 @@ const PIECE_MAP: Record<string, Piece> = {
 };
 
 /**
- * Parses the piece-placement field of a FEN string and returns a
- * Map<Square, Piece>. Ignores all other FEN fields (turn, castling, etc.).
- *
- * Returns an empty Map for an invalid or empty FEN.
- */
+Parses the piece-placement field of a FEN string and returns a
+Map<Square, Piece>. Ignores all other FEN fields (turn, castling, etc.).
+
+Returns an empty Map for an invalid or empty FEN.
+*/
 function parseFen(fen: string): Map<Square, Piece> {
   const result = new Map<Square, Piece>();
   const placement = fen.split(' ', 1)[0];

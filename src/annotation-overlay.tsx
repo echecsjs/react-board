@@ -122,17 +122,17 @@ function AnnotationOverlay({
 export default AnnotationOverlay;
 
 /**
- * Computes an SVG path `d` attribute for an arrow shape.
- *
- * The arrow is a single closed polygon: narrow shaft widening into a
- * triangular arrowhead. Seven points define the shape:
- *
- *   start-left ── shaft-left ── head-left
- *                                          ╲
- *                                            tip
- *                                          ╱
- *   start-right ─ shaft-right ─ head-right
- */
+Computes an SVG path `d` attribute for an arrow shape.
+
+The arrow is a single closed polygon: narrow shaft widening into a
+triangular arrowhead. Seven points define the shape:
+
+  start-left ── shaft-left ── head-left
+                                         ╲
+                                           tip
+                                         ╱
+  start-right ─ shaft-right ─ head-right
+*/
 export function arrowPath(
   fx: number,
   fy: number,

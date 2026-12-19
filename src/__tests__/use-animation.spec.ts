@@ -15,6 +15,7 @@ const whiteKing: Piece = { color: 'white', type: 'king' };
 
 // Stub refs for tests — no board element, no drop info
 const boardReference =
+  // eslint-disable-next-line unicorn/no-null -- React ref types require null
   createRef<HTMLDivElement>() as React.MutableRefObject<HTMLDivElement | null>;
 const dropReference: React.MutableRefObject<undefined> = { current: undefined };
 
